@@ -6,7 +6,7 @@ export default function Encebollado() {
       nombre="Encebollado"
       foto={require('../assets/encebollado.png')}
       ingredientes={[
-        'Atún',
+        'Albacora',
         'Yuca',
         'Cebolla',
         'Tomate',
@@ -15,8 +15,8 @@ export default function Encebollado() {
       ]}
       pasos={[
         'Cocinar la yuca',
-        'Preparar el refrito',
-        'Agregar el atún',
+        'Preparar el refrito con cebolla, tomate y cilantro',
+        'Agregar la albacora y mezclar',
         'Servir caliente',
       ]}
     />

@@ -1,5 +1,6 @@
 import { Image, ScrollView, StyleSheet, Text, View } from 'react-native';
 
+// Props: nombre, foto, ingredientes (lista) y pasos (lista)
 export default function DetalleReceta({ nombre, foto, ingredientes, pasos }) {
   return (
     <ScrollView style={styles.pantalla} contentContainerStyle={styles.contenido}>
@@ -16,7 +17,7 @@ export default function DetalleReceta({ nombre, foto, ingredientes, pasos }) {
       </View>
 
       <View style={styles.caja}>
-        <Text style={styles.subtitulo}>PREPARACIÓN</Text>
+        <Text style={[styles.subtitulo, styles.subtituloPreparacion]}>PREPARACIÓN</Text>
         {pasos.map((paso, indice) => (
           <Text key={paso} style={styles.texto}>
             {indice + 1}. {paso}
@@ -30,7 +31,7 @@ export default function DetalleReceta({ nombre, foto, ingredientes, pasos }) {
 const styles = StyleSheet.create({
   pantalla: {
     flex: 1,
-    backgroundColor: '#FAF7F0',
+    backgroundColor: '#FFFFFF',
   },
   contenido: {
     padding: 20,
@@ -42,8 +43,6 @@ const styles = StyleSheet.create({
     height: 260,
     resizeMode: 'cover',
     borderRadius: 16,
-    borderWidth: 2,
-    borderColor: '#2E7D32',
   },
   titulo: {
     fontSize: 26,
@@ -54,14 +53,22 @@ const styles = StyleSheet.create({
   caja: {
     backgroundColor: '#FFFFFF',
     borderWidth: 1,
-    borderColor: '#2E7D32',
+    borderColor: '#FFE0B2',
     borderRadius: 12,
     padding: 16,
     gap: 8,
+    shadowColor: '#000000',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.12,
+    shadowRadius: 8,
+    elevation: 4,
   },
   subtitulo: {
     fontSize: 18,
     fontWeight: 'bold',
+    color: '#E65100',
+  },
+  subtituloPreparacion: {
     color: '#2E7D32',
   },
   texto: {

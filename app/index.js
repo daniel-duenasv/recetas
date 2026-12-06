@@ -46,6 +46,7 @@ export default function Inicio() {
         <View key={receta.nombre} style={styles.tarjeta}>
           <View style={styles.contenedorFoto}>
             <Image source={receta.foto} style={styles.foto} />
+            {/* La dificultad se dibuja encima de la foto */}
             <View style={styles.insignia}>
               <Text style={styles.textoInsignia}>{receta.dificultad}</Text>
             </View>
@@ -74,7 +75,7 @@ export default function Inicio() {
 const styles = StyleSheet.create({
   pantalla: {
     flex: 1,
-    backgroundColor: '#FAF7F0',
+    backgroundColor: '#FFFFFF',
   },
   contenido: {
     padding: 20,
@@ -82,7 +83,7 @@ const styles = StyleSheet.create({
     gap: 20,
   },
   banner: {
-    backgroundColor: '#2E7D32',
+    backgroundColor: '#E65100',
     borderRadius: 16,
     padding: 20,
     alignItems: 'center',
@@ -97,26 +98,31 @@ const styles = StyleSheet.create({
   subtitulo: {
     fontSize: 15,
     textAlign: 'center',
-    color: '#E8F5E9',
+    color: '#FFF3E0',
   },
   etiquetaBanner: {
-    backgroundColor: '#E65100',
+    backgroundColor: '#FFFFFF',
     borderRadius: 20,
     paddingVertical: 6,
     paddingHorizontal: 14,
   },
   textoEtiquetaBanner: {
-    color: '#FFFFFF',
+    color: '#E65100',
     fontSize: 14,
     fontWeight: 'bold',
   },
   tarjeta: {
     backgroundColor: '#FFFFFF',
     borderWidth: 1,
-    borderColor: '#2E7D32',
+    borderColor: '#FFE0B2',
     borderRadius: 16,
     padding: 12,
     gap: 12,
+    shadowColor: '#000000',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.12,
+    shadowRadius: 8,
+    elevation: 4,
   },
   contenedorFoto: {
     width: '100%',

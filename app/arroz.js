@@ -12,12 +12,15 @@ export default function Arroz() {
         'Arvejas',
         'Cebolla',
         'Pimiento',
+        'Achiote',
+        'Cilantro'
       ]}
       pasos={[
         'Cocinar y desmenuzar el pollo',
-        'Preparar el refrito con las verduras',
-        'Cocinar el arroz con el caldo del pollo',
-        'Mezclar todo y servir',
+        'Preparar el refrito con la cebolla, pimiento, arvejas y zanahoria',
+        'Cocinar el arroz con el caldo del pollo y achiote',
+        'Mezclar el arroz con las verduras y el pollo desmenuzado ',
+        'Decorar con cilantro y servir caliente',
       ]}
     />
   );
