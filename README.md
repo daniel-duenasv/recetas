@@ -80,13 +80,3 @@ Si el celular y la computadora están en la misma red wifi y no hay bloqueos:
 ```bash
 npx expo start -c
 ```
-
-## Problemas comunes
-
-| Problema | Solución |
-|---|---|
-| `ERESOLVE could not resolve` al instalar | Agrega `--legacy-peer-deps` al comando de `npm install` |
-| Error al instalar `@expo/ngrok` de forma global | Instálalo en el proyecto con `npm install --save-dev @expo/ngrok --legacy-peer-deps` |
-| El túnel no conecta | Revisa que la computadora y el celular tengan internet. Algunas redes, como las de universidades, bloquean los túneles |
-| Los cambios no se ven | Reinicia con `npx expo start -c --tunnel ngrok` |
-| Al pulsar **Ver Receta** aparece "Unmatched Route" | Revisa que la ruta de `router.push()` coincida con el nombre del archivo en `app/` |
